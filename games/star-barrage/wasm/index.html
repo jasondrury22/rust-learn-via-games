@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Star Barrage</title>
+    <style>
+      body { background: #111; color: #eee; font-family: monospace; text-align: center; }
+      canvas { background: #000; image-rendering: pixelated; display: block; margin: 1em auto; }
+    </style>
+  </head>
+  <body>
+    <div id="hud"></div>
+    <canvas id="game" width="672" height="768"></canvas>
+    <p>Left/Right arrows move, Space fires, Enter restarts.</p>
+    <script type="module">
+      import init, { start } from "./pkg/star_barrage_wasm.js";
+      await init();
+      start();
+    </script>
+  </body>
+</html>

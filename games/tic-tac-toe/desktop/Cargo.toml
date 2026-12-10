@@ -1,0 +1,12 @@
+[package]
+name = "tic-tac-toe-desktop"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+tic-tac-toe-core = { path = "../core" }
+macroquad.workspace = true
+
+[lints]
+workspace = true

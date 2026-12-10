@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Paddle Ball</title>
+    <style>
+      body { background: #111; color: #eee; font-family: monospace; text-align: center; }
+      canvas { background: #000; display: block; margin: 1em auto; }
+    </style>
+  </head>
+  <body>
+    <canvas id="game" width="800" height="600"></canvas>
+    <p>Player 1: W / S. Player 2: Up / Down arrows. First to 11 wins.</p>
+    <script type="module">
+      import init, { start } from "./pkg/paddle_ball_wasm.js";
+      await init();
+      start();
+    </script>
+  </body>
+</html>

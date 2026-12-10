@@ -1,0 +1,14 @@
+/target/
+**/pkg/
+
+# OS temp files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*~
+
+# Secrets
+.env
+
+# Tracked on purpose: Cargo.lock and .kiro/

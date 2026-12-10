@@ -1,0 +1,52 @@
+[workspace]
+resolver = "3"
+members = [
+    "games/star-barrage/core",
+    "games/star-barrage/desktop",
+    "games/star-barrage/wasm",
+    "games/paddle-ball/core",
+    "games/paddle-ball/desktop",
+    "games/paddle-ball/wasm",
+    "games/tic-tac-toe/core",
+    "games/tic-tac-toe/desktop",
+    "games/tic-tac-toe/wasm",
+]
+default-members = [
+    "games/star-barrage/core",
+    "games/star-barrage/desktop",
+    "games/paddle-ball/core",
+    "games/paddle-ball/desktop",
+    "games/tic-tac-toe/core",
+    "games/tic-tac-toe/desktop",
+]
+
+[workspace.package]
+edition = "2024"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.dependencies]
+macroquad = "0.4"
+wasm-bindgen = "0.2"
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"
+js-sys = "0.3"
+console_error_panic_hook = "0.1"
+web-sys = { version = "0.3", features = [
+    "Window",
+    "Document",
+    "HtmlCanvasElement",
+    "CanvasRenderingContext2d",
+    "KeyboardEvent",
+    "MouseEvent",
+    "Element",
+    "Node",
+    "Event",
+    "EventTarget",
+] }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+unwrap_used = "deny"

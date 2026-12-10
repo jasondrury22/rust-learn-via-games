@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Tic-Tac-Toe</title>
+    <style>
+      body { background: #111; color: #eee; font-family: monospace; text-align: center; }
+      canvas { display: block; margin: 1em auto; cursor: pointer; }
+    </style>
+  </head>
+  <body>
+    <canvas id="game" width="360" height="480"></canvas>
+    <p>Click a square to place a mark. X goes first. Press R to reset.</p>
+    <script type="module">
+      import init, { start } from "./pkg/tic_tac_toe_wasm.js";
+      await init();
+      start();
+    </script>
+  </body>
+</html>

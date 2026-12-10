@@ -1,0 +1,18 @@
+[package]
+name = "paddle-ball-wasm"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+paddle-ball-core = { path = "../core" }
+wasm-bindgen.workspace = true
+js-sys.workspace = true
+console_error_panic_hook.workspace = true
+web-sys.workspace = true
+
+[lints]
+workspace = true
